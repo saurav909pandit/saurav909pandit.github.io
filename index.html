@@ -1,107 +1,143 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" data-theme="light">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Saurav Pandit - Personal Website</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Saurav Pandit — financial operations manager with a background in finance, accounting, bookkeeping and data analytics.">
+  <meta name="theme-color" content="#f8f7f2">
+  <title>Saurav Pandit — Finance &amp; Operations</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar">
-        <div class="container">
-            <div class="logo">Saurav Pandit</div>
-            <ul class="nav-links">
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#projects">Projects</a></li>
-                <li><a href="#contact">Contact</a></li>
-            </ul>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header" id="top">
+    <div class="shell nav-wrap">
+      <a class="brand" href="#top" aria-label="Saurav Pandit home">
+        <span class="brand-mark" aria-hidden="true">sp<span>.</span></span>
+        <span>Saurav Pandit</span>
+      </a>
+      <nav id="navigation" aria-label="Main navigation">
+        <a href="#experience">Experience</a><a href="#about">About</a><a href="#education">Education</a><a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Switch to dark mode" title="Switch appearance">
+          <span class="theme-icon" aria-hidden="true">☾</span>
+        </button>
+        <button class="icon-btn menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navigation"><span aria-hidden="true"></span><span aria-hidden="true"></span></button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero shell" aria-labelledby="hero-heading">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="status-dot"></span> Financial operations manager</p>
+        <h1 id="hero-heading">Hi, I’m<br>Saurav<span class="accent">.</span></h1>
+        <p class="hero-intro">I work at the intersection of finance, accounting and operations, helping businesses organize financial information and make better-informed decisions.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#experience">Explore my experience <span aria-hidden="true">↘</span></a>
+          <a class="button secondary" href="https://www.linkedin.com/in/saurav909pandit" target="_blank" rel="noopener noreferrer">LinkedIn <span aria-hidden="true">↗</span></a>
         </div>
-    </nav>
-
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="container">
-            <h1>Hi, I'm Saurav Pandit</h1>
-            <p class="tagline">Full-stack Developer & Creative Builder</p>
-            <a href="#projects" class="cta-button">View My Work</a>
-        </div>
+      </div>
+      <div class="hero-art finance-art" aria-hidden="true">
+        <div class="graphic-grid"></div>
+        <div class="graphic-ring ring-outer"></div>
+        <div class="graphic-ring ring-inner"></div>
+        <div class="graphic-cross cross-top">+</div><div class="graphic-cross cross-bottom">+</div>
+        <div class="graphic-monogram">sp<span>.</span></div>
+        <div class="graphic-line"></div>
+      </div>
     </section>
-
-    <!-- About Section -->
-    <section id="about" class="about">
-        <div class="container">
-            <h2>About Me</h2>
-            <p>
-                I'm a passionate developer with a love for creating beautiful and functional web experiences.
-                With expertise in modern web technologies, I enjoy turning ideas into reality.
-            </p>
-            <div class="skills">
-                <div class="skill-item">
-                    <h3>Frontend</h3>
-                    <p>HTML, CSS, JavaScript, React</p>
-                </div>
-                <div class="skill-item">
-                    <h3>Backend</h3>
-                    <p>Node.js, Python, SQL</p>
-                </div>
-                <div class="skill-item">
-                    <h3>Tools</h3>
-                    <p>Git, Docker, AWS</p>
-                </div>
-            </div>
+    <section id="experience" class="section shell" aria-labelledby="experience-heading">
+      <div class="section-heading">
+        <div><h2 id="experience-heading">Experience<span class="accent">.</span></h2></div>
+      </div>
+      <article class="current-role">
+        <div>
+          <p class="eyebrow"><span class="status-dot"></span> Current role · July 2026 – Present</p>
+          <h3>Financial Operations Manager</h3>
+          <p class="company">Icovy Marketing <span>· Clearfield, Utah</span></p>
+          <p class="role-summary">Leading financial operations and overseeing internal processes to support accurate reporting, operational efficiency and timely execution.</p>
+          <ul class="role-list">
+            <li>Manage bookkeeping, revenue tracking, invoicing, accounts receivable, collections and vendor transactions.</li>
+            <li>Prepare and analyze monthly financial reports, cash flow, expenses and performance metrics for leadership.</li>
+          </ul>
         </div>
+        <div class="focus-panel">
+          <h4>Areas of focus</h4>
+          <ul class="focus-list">
+            <li><span class="focus-mark" aria-hidden="true">↗</span> Financial reporting</li>
+            <li><span class="focus-mark" aria-hidden="true">↗</span> Cash flow &amp; revenue</li>
+            <li><span class="focus-mark" aria-hidden="true">↗</span> Accounts receivable</li>
+            <li><span class="focus-mark" aria-hidden="true">↗</span> Financial operations</li>
+          </ul>
+        </div>
+      </article>
+      <div class="experience-list">
+        <article class="experience-entry">
+          <div class="entry-meta"><p>Jan – Apr 2026</p><span>Clearfield, Utah</span></div>
+          <div><h3>Data Entry &amp; Finance Intern</h3><p class="company">Icovy Marketing</p><p>Maintained financial databases in Excel and internal systems, categorized transactions, generated invoices and supported account reconciliation in QuickBooks.</p></div>
+        </article>
+        <article class="experience-entry">
+          <div class="entry-meta"><p>Nov 2025 – Apr 2026</p><span>Ogden, Utah</span></div>
+          <div><h3>Accounting &amp; Finance Tutor</h3><p class="company">Weber State University</p><p>Provided one-to-one instruction in financial and managerial accounting, helping students break down complex concepts and prepare for exams.</p></div>
+        </article>
+        <article class="experience-entry">
+          <div class="entry-meta"><p>May – Aug 2025</p><span>Salt Lake City, Utah</span></div>
+          <div><h3>Junior Bookkeeper Intern</h3><p class="company">B&amp;B Bookkeeping and Accounting Services</p><p>Managed bookkeeping for 20+ clients across industries, categorized transactions, reconciled bank accounts and recorded revenue, receivables and payables in QuickBooks Online.</p></div>
+        </article>
+        <article class="experience-entry">
+          <div class="entry-meta"><p>Jan – Apr 2025</p><span>Ogden, Utah</span></div>
+          <div><h3>Volunteer Income Tax Assistant</h3><p class="company">Volunteer service</p><p>Prepared federal and state tax returns for individuals and explained tax concepts to clients from diverse backgrounds.</p></div>
+        </article>
+      </div>
     </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="projects">
-        <div class="container">
-            <h2>My Projects</h2>
-            <div class="projects-grid">
-                <div class="project-card">
-                    <div class="project-image" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
-                    <h3>Project One</h3>
-                    <p>A brief description of your amazing project goes here.</p>
-                    <a href="#" class="project-link">View Project →</a>
-                </div>
-                <div class="project-card">
-                    <div class="project-image" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
-                    <h3>Project Two</h3>
-                    <p>Another exciting project showcasing your skills and expertise.</p>
-                    <a href="#" class="project-link">View Project →</a>
-                </div>
-                <div class="project-card">
-                    <div class="project-image" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
-                    <h3>Project Three</h3>
-                    <p>Your third project demonstrating your technical abilities.</p>
-                    <a href="#" class="project-link">View Project →</a>
-                </div>
-            </div>
-        </div>
+    <section id="about" class="section shell about" aria-labelledby="about-heading">
+      <div class="about-copy">
+        <p class="eyebrow">About me</p><h2 id="about-heading">Finance meets<br>operations<span class="accent">.</span></h2>
+        <p>I’m a finance graduate with a background in accounting and economics. My experience spans financial operations, bookkeeping, reporting, data organization and financial education.</p>
+        <p>I enjoy connecting the details behind the numbers with the bigger picture, whether I’m organizing financial records, supporting leadership decisions or helping someone understand a complex concept.</p>
+      </div>
+      <div class="toolkit">
+        <h3>Skills &amp; tools</h3>
+        <div class="tool-row"><span>Finance</span><p>Financial reporting, cash flow analysis, revenue tracking</p></div>
+        <div class="tool-row"><span>Accounting</span><p>Bookkeeping, account reconciliation, invoicing, receivables</p></div>
+        <div class="tool-row"><span>Tools</span><p>QuickBooks Online, Excel</p></div>
+        <div class="tool-row"><span>Analytics</span><p>Tableau, KNIME</p></div>
+      </div>
     </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="contact">
-        <div class="container">
-            <h2>Get In Touch</h2>
-            <p>Feel free to reach out for collaborations or just a friendly hello!</p>
-            <div class="contact-links">
-                <a href="mailto:your.email@example.com" class="contact-item">Email</a>
-                <a href="https://github.com" class="contact-item">GitHub</a>
-                <a href="https://linkedin.com" class="contact-item">LinkedIn</a>
-                <a href="https://twitter.com" class="contact-item">Twitter</a>
-            </div>
-        </div>
+    <section id="education" class="section shell" aria-labelledby="education-heading">
+      <div class="section-heading"><div><h2 id="education-heading">Education<span class="accent">.</span></h2></div></div>
+      <div class="education-grid">
+        <article class="education-card">
+          <p class="eyebrow">Spring 2026</p>
+          <h3>Bachelor of Science in Finance</h3>
+          <p class="company">Weber State University</p>
+          <p class="school">Goddard School of Business &amp; Economics</p>
+          <p>Minors in Accounting and Economics</p>
+          <div class="gpa"><strong>3.85</strong><span>GPA</span></div>
+        </article>
+        <article class="education-card">
+          <h3>Professional development</h3>
+          <ul class="credentials">
+            <li><strong>CFA Program Level I Candidate</strong><span>CFA Institute</span></li>
+            <li><strong>Basic Economic Analysis</strong><span>Weber State University</span></li>
+            <li><strong>Data Analytics</strong><span>Weber State University</span></li>
+          </ul>
+        </article>
+      </div>
     </section>
-
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <p>&copy; 2026 Saurav Pandit. All rights reserved.</p>
-        </div>
-    </footer>
-
-    <script src="script.js"></script>
+    <section id="contact" class="shell contact" aria-labelledby="contact-heading">
+      <div class="contact-inner">
+        <div><p class="eyebrow">Contact</p><h2 id="contact-heading">Let’s connect<span>.</span></h2><p>Connect with me on LinkedIn to talk about finance, accounting and business operations.</p></div>
+        <a href="https://www.linkedin.com/in/saurav909pandit" class="button contact-button" target="_blank" rel="noopener noreferrer">Connect on LinkedIn <span aria-hidden="true">↗</span></a>
+      </div>
+    </section>
+  </main>
+  <footer class="shell footer">
+    <p>© <span id="year">2026</span> Saurav Pandit</p>
+    <a href="#top" class="text-link">Back to top <span aria-hidden="true">↑</span></a>
+  </footer>
 </body>
 </html>

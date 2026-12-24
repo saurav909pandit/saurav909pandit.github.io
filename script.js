@@ -1,36 +1,48 @@
-// Smooth scrolling for navigation links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
-        }
-    });
+'use strict';
+
+const root = document.documentElement;
+root.classList.add('js');
+const themeToggle = document.querySelector('.theme-toggle');
+const themeIcon = document.querySelector('.theme-icon');
+const themeColor = document.querySelector('meta[name="theme-color"]');
+const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
+function savedTheme() {
+  try { return localStorage.getItem('portfolio-theme'); } catch { return null; }
+}
+function applyTheme(theme) {
+  root.dataset.theme = theme;
+  const dark = theme === 'dark';
+  themeToggle.setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
+  themeIcon.textContent = dark ? '☀' : '☾';
+  themeColor.content = dark ? '#111a16' : '#f8f7f2';
+}
+const stored = savedTheme();
+applyTheme(stored === 'dark' || stored === 'light' ? stored : (prefersDark.matches ? 'dark' : 'light'));
+themeToggle.addEventListener('click', () => {
+  const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+  applyTheme(next);
+  try { localStorage.setItem('portfolio-theme', next); } catch {}
+});
+prefersDark.addEventListener('change', event => {
+  if (!['dark', 'light'].includes(savedTheme())) applyTheme(event.matches ? 'dark' : 'light');
 });
 
-// Add scroll animation for elements
-const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -100px 0px'
-};
-
-const observer = new IntersectionObserver(function(entries) {
-    entries.forEach(entry => {
-        if (entry.isIntersecting) {
-            entry.target.style.opacity = '1';
-            entry.target.style.transform = 'translateY(0)';
-        }
-    });
-}, observerOptions);
-
-// Observe project cards for animation
-document.querySelectorAll('.project-card').forEach(card => {
-    card.style.opacity = '0';
-    card.style.transform = 'translateY(20px)';
-    card.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
-    observer.observe(card);
+const navigation = document.getElementById('navigation');
+const menuToggle = document.querySelector('.menu-toggle');
+function setMenu(open) {
+  navigation.classList.toggle('open', open);
+  menuToggle.setAttribute('aria-expanded', String(open));
+  menuToggle.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+}
+menuToggle.addEventListener('click', () => setMenu(menuToggle.getAttribute('aria-expanded') !== 'true'));
+navigation.addEventListener('click', event => {
+  if (event.target.closest('a')) setMenu(false);
 });
+document.addEventListener('keydown', event => {
+  if (event.key === 'Escape' && menuToggle.getAttribute('aria-expanded') === 'true') {
+    setMenu(false);
+    menuToggle.focus();
+  }
+});
+window.matchMedia('(max-width: 680px)').addEventListener('change', () => setMenu(false));
+document.getElementById('year').textContent = new Date().getFullYear();
